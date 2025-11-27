@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Boîte de Nuit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGO -->
+    <img class="logo" src="img/Logo WAREHOUSE .png" alt="Logo boîte">
+
+    <!-- COULEURS NÉON -->
+    <div class="color-switcher">
+        <button onclick="setNeon('red')">Rouge</button>
+        <button onclick="setNeon('cyan')">Bleu</button>
+        <button onclick="setNeon('hotpink')">Rose</button>
+        <button onclick="setNeon('lime')">Vert</button>
+    </div>
+
+    <h1 class="neon">MENU BOISSONS</h1>
+
+    <div class="menu-container">
+
+        <a href="vodka.html" class="item">
+            <img src="img/vodka.png">
+            <h3 class="neon">Vodka</h3>
+        </a>
+
+        <a href="whisky.html" class="item">
+            <img src="img/whisky.png">
+            <h3 class="neon">Whisky</h3>
+        </a>
+
+         <a href="champagne.html" class="item">
+            <img src="img/champagnes.png">
+            <h3 class="neon">Champagne</h3>
+        </a>
+        <a href="tequila.html" class="item">
+            <img src="img/tequila.jpeg">
+            <h3 class="neon">Tequilla</h3>
+        </a>
+
+        <a href="biere.html" class="item">
+            <img src="img/bierelocale&importé.jpeg">
+            <h3 class="neon">Bière locales & importées</h3>
+        </a>
+
+       
+        <a href="cognac.html" class="item">
+            <img src="img/cognac.jpeg">
+            <h3 class="neon">cognac</h3>
+        </a>
+
+         <a href="liquer.html" class="item">
+            <img src="img/liqueur.jpeg">
+            <h3 class="neon">liquer</h3>
+        </a>
+
+         <a href="wine.html" class="item">
+            <img src="img/vin.png">
+            <h3 class="neon">wine</h3>
+        </a>
+
+         <a href="gin.html" class="item">
+            <img src="img/gins.png">
+            <h3 class="neon">gin</h3>
+        </a>
+
+         <a href="cider.html" class="item">
+            <img src="img/cider.jpeg">
+            <h3 class="neon">cider</h3>
+        </a>
+
+         <a href="soft.html" class="item">
+            <img src="img/soft.png">
+            <h3 class="neon">soft</h3>
+        </a>
+
+         <a href="cocktail.html" class="item">
+            <img src="img/cocktail.png">
+            <h3 class="neon">cocktail</h3>
+        </a>
+
+         <a href="shoot.html" class="item">
+            <img src="img/shoot.jpeg">
+            <h3 class="neon">shoot</h3>
+        </a>
+         <a href="shisha.html" class="item">
+            <img src="img/shisha.jpeg">
+            <h3 class="neon">shisha</h3>
+        </a>
+    </div>
+
+<script>
+function setNeon(color) {
+    document.documentElement.style.setProperty('--neon-color', color);
+}
+</script>
+
+</body>
+</html>

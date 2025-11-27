@@ -1,0 +1,94 @@
+:root {
+    --neon-color: red;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+    font-family: Arial, sans-serif;
+    color: var(--neon-color);
+}
+
+
+/* LOGO */
+.logo {
+    display: block;
+    margin: 15px auto;
+    width: 150px;
+    transition: 0.4s;
+}
+.logo:hover {
+    filter: drop-shadow(0 0 15px var(--neon-color));
+    transform: scale(1.05);
+}
+
+/* TITRES */
+h1 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 2.7rem;
+    animation: pulse 3s infinite;
+    color: var(--neon-color);
+}
+
+/* MENU */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+/* CARTE DES BOISSONS */
+.item {
+    background: #111;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.4);
+    text-decoration: none;
+    color: var(--neon-color);
+    transition: 0.3s ease;
+    border: 1px solid rgba(255,0,0,0.3);
+}
+
+.item:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px var(--neon-color), 0 0 60px var(--neon-color);
+    border-color: var(--neon-color);
+}
+
+.item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+.item:hover img {
+    filter: brightness(1.35);
+}
+
+/* BOUTONS DE COULEUR NEON */
+.color-switcher {
+    text-align: center;
+    margin-bottom: 15px;
+}
+.color-switcher button {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #111;
+    color: white;
+    box-shadow: 0 0 10px var(--neon-color);
+    transition: 0.3s;
+}
+.color-switcher button:hover {
+    transform: scale(1.1);
+}
